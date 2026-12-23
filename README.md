@@ -1,6 +1,6 @@
 # PawMate: Smart IoT Pet Feeder & Monitoring System
 
-PawMate is a cross-platform mobile application and IoT-integrated smart pet feeding system. Instead of blindly dispensing food whenever a sensor is tripped, PawMate uses a **user-in-the-loop** workflow: it filters proximity readings with a 3-second presence threshold, alerts the owner via a real-time notification, and dispenses food only after remote approval.![PawMate Project](prototype.jpg)
+PawMate is a cross-platform mobile application and IoT-integrated smart pet feeding system. Instead of blindly dispensing food whenever a sensor is tripped, PawMate uses a **user-in-the-loop** workflow: it filters proximity readings with a 3-second presence threshold, alerts the owner via a real-time notification, and dispenses food only after remote approval.![PawMate Project](prototype.jpeg)
 
 ---
 
